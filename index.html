@@ -73,7 +73,6 @@ nav{
 }
 .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:40px;align-items:center;position:relative;z-index:2}
 .hero-logo{width:min(200px,48%);margin-bottom:14px}
-.hero-brand{font-size:22px;font-weight:900;letter-spacing:.12em;color:var(--navy);margin:0 0 14px;text-transform:uppercase}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase;margin-bottom:12px}
 h1,h2,h3{margin:0;color:var(--navy);line-height:1.08}
 h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
@@ -88,7 +87,7 @@ h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
   background:linear-gradient(145deg,var(--navy),#0B4588 55%,#103E7B);
   box-shadow:0 26px 60px rgba(8,47,103,.22);color:white;
 }
-.hero-visual .big{font-size:62px;font-weight:900;opacity:.96;line-height:1}
+.hero-visual .big{font-size:clamp(38px,4vw,56px);font-weight:900;opacity:.96;line-height:1}
 .hero-visual .visual-title{color:white;font-size:28px;font-weight:800;line-height:1.08;margin:10px 0}
 .hero-visual p{color:rgba(255,255,255,.82);font-size:16px;margin:0}
 .flow{display:grid;gap:16px;margin-top:32px}
@@ -280,7 +279,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
 <nav>
   <div class="container nav-inner">
-    <a class="brand-lockup" href="#inicio" aria-label="plural — início"><span class="brand-name">plural</span></a>
+    <a class="brand-lockup" href="#inicio" aria-label="plural — início"><img src="logo_plural.png" class="nav-logo" alt="plural"></a>
     <a class="mobile-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia%20e%20gostaria%20de%20conversar%20sobre%20uma%20necessidade." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
     <div class="nav-links">
       <a href="#solucoes">Soluções</a>
@@ -298,7 +297,6 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 <header class="hero" id="inicio">
   <div class="container hero-grid">
     <div>
-      <div class="hero-brand">plural</div>
       <div class="eyebrow">Projetos • Captação • Educação • Inteligência Artificial</div>
       <h1>Experiência de vida, estratégia e inteligência para projetos que geram impacto.</h1>
       <p>A plural é o espaço profissional de Marco Antonio Marinho dos Santos e da Plural Inteligência. Uma única trajetória transforma escuta, repertório e método em projetos, formações e soluções aplicáveis.</p>
@@ -308,8 +306,8 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
       </div>
     </div>
     <div class="hero-visual">
-      <div class="big">MAMS.</div>
-      <p class="visual-title">Plural na visão. Preciso na execução.</p>
+      <div class="big">Da ideia ao impacto</div>
+      <p class="visual-title">Visão ampla. Execução precisa.</p>
       <p>Um trabalho conectado entre diagnóstico, projeto, financiamento e resultado.</p>
       <div class="flow">
         <div class="flow-item"><span class="dot d1"></span><strong>Diagnóstico e estruturação</strong></div>
@@ -410,7 +408,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
       <article class="case"><div class="year">2022–2024</div><h3>CECIERJ / UAB / UERJ</h3><p>Coordenação pedagógica, análise de projetos, formação continuada, metodologias híbridas e tecnologias educacionais.</p><span class="role">Repertório da plural · coordenação pedagógica</span></article>
       <article class="case"><div class="year">2023</div><h3>Rio Innovation Week</h3><p>Co-curadoria, articulação com universidades públicas, avaliação técnica de projetos e startups e desenvolvimento de conteúdos sobre inovação e diversidade.</p><span class="role">plural · co-curadoria e avaliação técnica</span></article>
       <article class="case"><div class="year">2026</div><h3>Autolabor</h3><p>Estratégia de captação, qualificação de parceiros e investidores e organização da abordagem comercial.</p><span class="role">plural · estratégia e captação</span></article>
-      <article class="case"><div class="year">2026 · Em estruturação</div><h3>O Apito e o Sagrado</h3><p>Participação na coordenação geral, pesquisa de história oral e articulação institucional de um projeto de memória e patrimônio imaterial no Complexo do Alemão.</p><span class="role">Instituto Move o Mundo · participação técnica de Marco Antonio</span></article>
+      <article class="case"><div class="year">2026 · Em estruturação</div><h3>O Apito e o Sagrado</h3><p>Projeto autoral de memória e patrimônio imaterial no Complexo do Alemão, com coordenação geral, pesquisa de história oral, articulação institucional e construção de acervo cultural.</p><span class="role">Projeto autoral de Marco Antonio Marinho dos Santos</span></article>
     </div>
   </div>
 </section>
@@ -418,7 +416,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 <section class="section" id="sobre">
   <div class="container about-grid">
     <figure class="about-panel">
-      <img src="marco-antonio-plural.webp" width="1400" height="1120" loading="lazy" alt="Ilustração de Marco Antonio trabalhando em planejamento de projetos na Plural Inteligência">
+      <img src="marco-antonio-plural-caderno-corrigido.webp" width="1402" height="1122" loading="lazy" alt="Ilustração de Marco Antonio trabalhando em planejamento de projetos na Plural Inteligência">
       <figcaption class="about-caption">
         <span class="since">plural · desde 2019</span>
         <strong>Marco Antonio Marinho dos Santos</strong>
@@ -545,7 +543,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   <div class="container">
     <div class="footer-grid">
       <div>
-        <p class="brand-name" style="color:#fff;margin:0 0 10px">plural</p>
+        <img src="logo_plural.png" class="footer-logo" alt="plural">
         <p>Marco Antonio Marinho dos Santos + Plural Inteligência<br>Educação • Inovação • IA • Projetos • Impacto</p>
       </div>
       <div>
