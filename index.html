@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plural Inteligência | Projetos, Educação, Inovação e IA</title>
-<meta name="description" content="Plural Inteligência transforma desafios em projetos viáveis, financiáveis e executáveis, conectando captação, educação, inovação, IA e gestão.">
-<meta property="og:title" content="Plural Inteligência | Projetos, Educação, Inovação e IA">
-<meta property="og:description" content="Transformamos ideias em projetos viáveis, financiáveis e executáveis, conectando estratégia, educação, inovação, tecnologia e gestão.">
+<title>plural | Projetos, Educação e Inteligência Aplicada</title>
+<meta name="description" content="plural reúne a trajetória de Marco Antonio Marinho dos Santos e a atuação da Plural Inteligência em projetos, captação, educação, inovação e inteligência artificial.">
+<meta property="og:title" content="plural | Projetos, Educação e Inteligência Aplicada">
+<meta property="og:description" content="Uma trajetória, uma estrutura de trabalho: projetos, educação, inovação e inteligência aplicada para gerar impacto.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mmarinhosantos.github.io/">
 <meta property="og:image" content="https://mmarinhosantos.github.io/logo_plural.png">
@@ -36,6 +36,9 @@ body{
   line-height:1.55;
 }
 a{color:inherit;text-decoration:none}
+.skip-link{position:fixed;left:16px;top:-60px;z-index:50;background:var(--navy);color:#fff;padding:12px 16px;border-radius:10px;font-weight:800}
+.skip-link:focus{top:16px}
+a:focus-visible,video:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
 .container{width:min(1120px, calc(100% - 40px));margin:auto}
 nav{
   position:sticky;top:0;z-index:20;
@@ -45,6 +48,8 @@ nav{
 }
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:88px}
 .nav-logo{height:70px;width:auto;display:block}
+.brand-lockup{display:flex;align-items:center;gap:12px}
+.brand-name{font-weight:900;letter-spacing:.055em;color:var(--navy);font-size:22px;white-space:nowrap}
 .mobile-cta{display:none;background:var(--navy);color:#fff;padding:10px 14px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 7px 18px rgba(8,47,103,.15)}
 .nav-links{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:700;color:var(--navy)}
 .nav-links a:hover{color:var(--cyan)}
@@ -68,6 +73,7 @@ nav{
 }
 .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:40px;align-items:center;position:relative;z-index:2}
 .hero-logo{width:min(200px,48%);margin-bottom:14px}
+.hero-brand{font-size:22px;font-weight:900;letter-spacing:.12em;color:var(--navy);margin:0 0 14px;text-transform:uppercase}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase;margin-bottom:12px}
 h1,h2,h3{margin:0;color:var(--navy);line-height:1.08}
 h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
@@ -83,7 +89,7 @@ h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
   box-shadow:0 26px 60px rgba(8,47,103,.22);color:white;
 }
 .hero-visual .big{font-size:62px;font-weight:900;opacity:.96;line-height:1}
-.hero-visual h3{color:white;font-size:28px;margin:10px 0}
+.hero-visual .visual-title{color:white;font-size:28px;font-weight:800;line-height:1.08;margin:10px 0}
 .hero-visual p{color:rgba(255,255,255,.82);font-size:16px;margin:0}
 .flow{display:grid;gap:16px;margin-top:32px}
 .flow-item{display:flex;gap:15px;align-items:center;border:1px solid rgba(255,255,255,.14);padding:14px;border-radius:16px;background:rgba(255,255,255,.06)}
@@ -111,6 +117,11 @@ h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
 .service h3{color:white;font-size:26px}
 .service p{color:rgba(255,255,255,.88);font-size:16px}
 .service small{font-weight:800;letter-spacing:.05em;text-transform:uppercase;opacity:.9}
+.service .service-audience{display:block;margin:12px 0 4px;font-size:13px;font-weight:800;color:#fff}
+.service ul{margin:14px 0 22px;padding-left:20px;color:rgba(255,255,255,.92);font-size:15px}
+.service li+li{margin-top:7px}
+.service .service-cta{display:inline-flex;align-self:flex-start;margin-top:auto;padding:10px 14px;border:1px solid rgba(255,255,255,.42);border-radius:999px;color:#fff;font-size:13px;font-weight:800}
+.service .service-cta:hover{background:rgba(255,255,255,.12)}
 .s1{background:linear-gradient(145deg,#073E80,#0B62B0)}
 .s2{background:linear-gradient(145deg,#0797AE,#20BCC7)}
 .s3{background:linear-gradient(145deg,#7C209F,#A32CC1)}
@@ -136,20 +147,38 @@ h1{font-size:clamp(38px,4.2vw,50px);letter-spacing:-.035em}
 .case h3{font-size:23px;margin:7px 0 8px}
 .case p{color:var(--muted);margin:0}
 .case .role{display:inline-block;margin-top:14px;font-size:12px;font-weight:800;color:var(--navy);background:#ECF5FB;padding:7px 10px;border-radius:999px}
+.portfolio-note{max-width:900px;margin:0 auto 28px;padding:16px 20px;border-left:4px solid var(--cyan);background:#fff;border-radius:12px;color:var(--muted)}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
-.about-panel{background:linear-gradient(145deg,#062C62,#0B4F98);border-radius:28px;padding:40px;color:white;min-height:360px;display:flex;flex-direction:column;justify-content:space-between}
-.about-panel img{width:220px;filter:brightness(0) invert(1);opacity:.96}
-.about-panel .since{font-size:54px;font-weight:900;line-height:1}
+.about-panel{background:#062C62;border-radius:28px;color:white;overflow:hidden;display:grid;grid-template-rows:auto auto;max-width:620px;box-shadow:0 20px 50px rgba(8,47,103,.18)}
+.about-panel img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:center}
+.about-caption{padding:20px 24px 22px;background:linear-gradient(110deg,#062D65,#0B5CA5)}
+.about-caption .since{display:block;margin-bottom:7px;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#7FE7EF}
+.about-caption strong{display:block;font-size:20px;line-height:1.25}
+.about-caption p{margin:5px 0 0;color:rgba(255,255,255,.82);font-size:14px}
 .about-copy h2{font-size:clamp(32px,4vw,48px)}
 .about-copy p{color:var(--muted);font-size:17px}
+.founder-role{font-weight:800;color:var(--navy)!important}
 .about-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
 .about-pill{border:1px solid var(--line);border-radius:14px;padding:14px;font-weight:700;color:var(--navy);background:#fff}
+.book-grid{display:grid;grid-template-columns:minmax(250px,.72fr) 1.28fr;gap:58px;align-items:center}
+.book-cover{margin:0;max-width:430px;width:100%;justify-self:center}
+.book-cover img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 24px 60px rgba(8,47,103,.24)}
+.book-copy h2{font-size:clamp(34px,4vw,52px)}
+.book-lead{font-size:18px;color:var(--muted);margin:16px 0 26px}
+.chapter-label{display:inline-flex;padding:8px 13px;border-radius:999px;background:rgba(18,167,189,.11);color:var(--blue);font-size:12px;font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+.book-quotes{display:grid;gap:14px;margin-top:22px}
+.book-quote{margin:0;padding:20px 22px;border-left:4px solid var(--cyan);background:#fff;border-radius:0 16px 16px 0;color:var(--navy);font-size:19px;font-weight:800;line-height:1.38;box-shadow:0 9px 25px rgba(8,47,103,.06)}
+.book-quote:nth-child(2){border-color:var(--purple)}
+.book-quote:nth-child(3){border-color:var(--green)}
+.book-note{margin:20px 0 0;color:var(--muted);font-size:14px}
 .article-intro{max-width:820px;margin:0 auto;text-align:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:38px;box-shadow:0 10px 28px rgba(8,47,103,.06)}
 .article-intro p{color:var(--muted);font-size:17px;margin:0 0 24px}
 .cta-box{border-radius:30px;padding:54px;background:linear-gradient(100deg,#062D65,#0B5CA5 58%,#109EB4);color:#fff;text-align:center;box-shadow:0 20px 50px rgba(8,47,103,.18)}
 .cta-box h2{color:#fff;font-size:clamp(32px,4vw,48px)}
 .cta-box p{max-width:720px;margin:16px auto 28px;color:rgba(255,255,255,.84);font-size:18px}
 .cta-box .btn{background:#fff;color:var(--navy)}
+.cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.cta-actions .btn{min-width:210px}
 footer{background:#041F45;color:#fff;padding:45px 0 28px}
 .footer-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:38px;align-items:start}
 .footer-logo{width:230px;max-width:100%;margin-bottom:12px;filter:brightness(0) invert(1)}
@@ -161,7 +190,8 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   .nav-links{display:none}
   .mobile-cta{display:inline-flex;align-items:center;justify-content:center}
   .hero{min-height:auto;padding:70px 0}
-  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero-grid,.about-grid,.book-grid{grid-template-columns:1fr}
+  .about-panel{width:100%;margin-inline:auto}
   .hero-visual{min-height:auto}
   .triple,.cards3,.audience-grid{grid-template-columns:1fr}
   .method{grid-template-columns:1fr 1fr;gap:26px}
@@ -169,15 +199,18 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   .timeline{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}
   .about-list{grid-template-columns:1fr}
+  .cta-actions{display:grid}
+  .cta-actions .btn{width:100%}
 }
 @media(max-width:560px){
   .container{width:min(100% - 28px,1120px)}
   .section{padding:68px 0}
-  h1{font-size:42px}
+  h1{font-size:36px}
   .hero p{font-size:18px}
   .method{grid-template-columns:1fr}
   .nav-inner{min-height:72px;gap:12px}
   .nav-logo{height:54px}
+  .brand-name{font-size:14px}
   .mobile-cta{font-size:11px;padding:9px 12px}
 }
 
@@ -244,41 +277,44 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
 <nav>
   <div class="container nav-inner">
-    <a href="#inicio"><img src="logo_plural.png" class="nav-logo" alt="Plural Inteligência"></a>
-    <a class="mobile-cta"  href="https://wa.me/message/RKMMH5FBGR34D1" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+    <a class="brand-lockup" href="#inicio" aria-label="plural — início"><span class="brand-name">plural</span></a>
+    <a class="mobile-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia%20e%20gostaria%20de%20conversar%20sobre%20uma%20necessidade." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
     <div class="nav-links">
       <a href="#solucoes">Soluções</a>
       <a href="#publicos">Para quem</a>
       <a href="#metodo">Método</a>
       <a href="#projetos">Projetos</a>
       <a href="#sobre">Sobre</a>
-      <a class="nav-cta"  href="https://wa.me/message/RKMMH5FBGR34D1" target="_blank" rel="noopener noreferrer">Falar com a Plural</a>
+      <a href="#livro">Livro</a>
+      <a class="nav-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20plural%20e%20gostaria%20de%20conversar%20sobre%20uma%20necessidade." target="_blank" rel="noopener noreferrer">Falar com a plural</a>
     </div>
   </div>
 </nav>
 
+<main id="conteudo-principal">
 <header class="hero" id="inicio">
   <div class="container hero-grid">
     <div>
-      <img src="logo_plural.png" class="hero-logo" alt="Plural Inteligência">
-      <div class="eyebrow">Projetos • Educação • Inovação • Inteligência Artificial</div>
-      <h1>Transformamos ideias em projetos viáveis, financiáveis e executáveis.</h1>
-      <p>Ajudamos organizações a transformar desafios em projetos, recursos e impacto — conectando estratégia, educação, inovação, tecnologia e gestão.</p>
+      <div class="hero-brand">plural</div>
+      <div class="eyebrow">Projetos • Captação • Educação • Inteligência Artificial</div>
+      <h1>Experiência de vida, estratégia e inteligência para projetos que geram impacto.</h1>
+      <p>A plural é o espaço profissional de Marco Antonio Marinho dos Santos e da Plural Inteligência. Uma única trajetória transforma escuta, repertório e método em projetos, formações e soluções aplicáveis.</p>
       <div class="actions">
-        <a class="btn btn-primary"  href="https://wa.me/message/RKMMH5FBGR34D1" target="_blank" rel="noopener noreferrer">QUERO TIRAR MEU PROJETO DO PAPEL</a>
+        <a class="btn btn-primary" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia.%20Quero%20estruturar%20ou%20viabilizar%20um%20projeto." target="_blank" rel="noopener noreferrer">QUERO ESTRUTURAR UM PROJETO</a>
         <a class="btn btn-ghost" href="#projetos">Conhecer experiências</a>
       </div>
     </div>
     <div class="hero-visual">
-      <div class="big">Plural.</div>
-      <h3>Inteligência para sair do papel.</h3>
-      <p>Da leitura do desafio à estruturação, viabilização, execução e mensuração de resultados.</p>
+      <div class="big">MAMS.</div>
+      <p class="visual-title">Plural na visão. Preciso na execução.</p>
+      <p>Um trabalho conectado entre diagnóstico, projeto, financiamento e resultado.</p>
       <div class="flow">
-        <div class="flow-item"><span class="dot d1"></span><strong>Projetos e captação</strong></div>
-        <div class="flow-item"><span class="dot d2"></span><strong>Educação e inovação</strong></div>
-        <div class="flow-item"><span class="dot d3"></span><strong>IA, processos e estratégia</strong></div>
+        <div class="flow-item"><span class="dot d1"></span><strong>Diagnóstico e estruturação</strong></div>
+        <div class="flow-item"><span class="dot d2"></span><strong>Orçamento, editais e captação</strong></div>
+        <div class="flow-item"><span class="dot d3"></span><strong>Execução, indicadores e evidências</strong></div>
       </div>
     </div>
   </div>
@@ -286,13 +322,13 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 
 <section class="section">
   <div class="container problem-copy">
-    <h2>Boas ideias não podem morrer por falta de projeto, estratégia ou recurso.</h2>
-    <p>Muitas organizações sabem o que querem transformar, mas encontram dificuldades para estruturar projetos, captar recursos, organizar a execução e transformar boas intenções em resultados.</p>
-    <p>A Plural conecta estratégia, educação, inovação, tecnologia e gestão para transformar desafios em projetos concretos e executáveis.</p>
+    <h2>Entre a boa ideia e o recurso existe um projeto que precisa convencer, caber no orçamento e funcionar na prática.</h2>
+    <p>Muitas organizações conhecem o problema que desejam enfrentar, mas precisam organizar escopo, regras, orçamento, parceiros, responsabilidades e evidências para avançar.</p>
+    <p>A plural transforma essa complexidade em uma proposta coerente, defensável e executável.</p>
     <div class="triple">
-      <div class="mini-step"><h3>ESTRUTURAR</h3><p>Transformar ideias em projetos.</p></div>
-      <div class="mini-step"><h3>VIABILIZAR</h3><p>Encontrar caminhos, recursos e parceiros.</p></div>
-      <div class="mini-step"><h3>EXECUTAR</h3><p>Transformar planejamento em resultado.</p></div>
+      <div class="mini-step"><h3>CLAREZA</h3><p>Problema, público e resultado esperado claramente definidos.</p></div>
+      <div class="mini-step"><h3>ADERÊNCIA</h3><p>Escopo, orçamento e exigências institucionais conectados.</p></div>
+      <div class="mini-step"><h3>EXECUÇÃO</h3><p>Responsabilidades, cronograma, indicadores e evidências organizados.</p></div>
     </div>
   </div>
 </section>
@@ -301,13 +337,13 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Soluções</div>
-      <h2>Soluções para transformar desafios em projetos que saem do papel.</h2>
-      <p>Estratégia, projeto e execução conectados para transformar boas ideias em resultados concretos.</p>
+      <h2>Três frentes de trabalho, uma lógica: transformar complexidade em decisão e execução.</h2>
+      <p>Cada solução começa pelo contexto do cliente e termina em entregas que podem ser aplicadas.</p>
     </div>
     <div class="cards3">
-      <div class="service s1"><div><small>01</small><h3>Projetos & Captação</h3><p>Da ideia ao financiamento. Projetos, editais, MROSC, leis de incentivo, orçamento, indicadores e estratégias de captação.</p></div></div>
-      <div class="service s2"><div><small>02</small><h3>Educação & Inovação</h3><p>Educação conectada ao presente. IA aplicada à educação, BNCC, formação, Projeto de Vida, diversidade e metodologias inovadoras.</p></div></div>
-      <div class="service s3"><div><small>03</small><h3>IA & Estratégia</h3><p>Mais inteligência, menos operação. Automação, curadoria, conteúdo estratégico, inteligência de processos e aplicação prática de IA.</p></div></div>
+      <div class="service s1"><div><small>01 · Porta de entrada</small><h3>Projetos & Captação</h3><span class="service-audience">Para OSCs, institutos, empresas e governos</span><p>Estruturação técnica e estratégica para transformar demandas em projetos coerentes e financiáveis.</p><ul><li>Editais, MROSC e leis de incentivo</li><li>Objetivos, metas, orçamento e indicadores</li><li>Estratégia de captação e parcerias</li></ul></div><a class="service-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20projetos%20e%20capta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Conversar sobre projetos</a></div>
+      <div class="service s2"><div><small>02</small><h3>Educação & Inovação</h3><span class="service-audience">Para escolas, redes e organizações educacionais</span><p>Soluções que conectam currículo, formação, tecnologia e desafios reais de aprendizagem.</p><ul><li>Formação e tecnologia educacional</li><li>IA aplicada à educação</li><li>Currículo, BNCC e metodologias</li></ul></div><a class="service-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20educa%C3%A7%C3%A3o%20e%20inova%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Conversar sobre educação</a></div>
+      <div class="service s3"><div><small>03</small><h3>IA & Estratégia</h3><span class="service-audience">Para equipes que precisam ganhar tempo e consistência</span><p>Aplicação prática de inteligência artificial em processos, pesquisa, curadoria e comunicação.</p><ul><li>Mapeamento de processos</li><li>Automação de tarefas recorrentes</li><li>Conteúdo e inteligência aplicada</li></ul></div><a class="service-cta" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20IA%2C%20processos%20e%20estrat%C3%A9gia." target="_blank" rel="noopener noreferrer">Conversar sobre IA</a></div>
     </div>
   </div>
 </section>
@@ -331,7 +367,8 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Para quem trabalhamos</div>
-      <h2>Para organizações e profissionais que precisam transformar desafios em projetos, inovação e impacto.</h2>
+      <h2>Atuação orientada ao contexto de cada organização.</h2>
+      <p>O ponto de partida muda conforme o território, a finalidade, as regras e a capacidade de execução.</p>
     </div>
     <div class="audience-grid">
       <div class="audience"><strong>OSCs, Institutos e Fundações</strong><span>Projetos, captação e impacto social.</span></div>
@@ -348,11 +385,11 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Método Plural</div>
-      <h2>Como transformamos desafios em projetos</h2>
-      <p>Da escuta ao resultado, organizamos cada etapa para transformar problemas complexos em soluções executáveis.</p>
+      <h2>Como a Plural organiza o trabalho</h2>
+      <p>Da compreensão do problema às evidências de resultado, cada etapa prepara a próxima.</p>
     </div>
     <div class="method">
-      <div class="method-step"><div class="num n1">01</div><h3>ESCUTAR</h3><p>Entender o problema, o contexto e o resultado esperado.</p></div>
+      <div class="method-step"><div class="num n1">01</div><h3>DIAGNOSTICAR</h3><p>Entender o problema, o contexto e o resultado esperado.</p></div>
       <div class="method-step"><div class="num n2">02</div><h3>ESTRUTURAR</h3><p>Transformar necessidades em projeto, estratégia e plano de ação.</p></div>
       <div class="method-step"><div class="num n3">03</div><h3>VIABILIZAR</h3><p>Identificar recursos, parceiros, tecnologias e oportunidades.</p></div>
       <div class="method-step"><div class="num n4">04</div><h3>IMPLEMENTAR</h3><p>Organizar responsabilidades, execução e entregas.</p></div>
@@ -364,49 +401,74 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 <section class="section light" id="projetos">
   <div class="container">
     <div class="section-head">
-      <div class="eyebrow">Inteligência construída na prática</div>
-      <h2>Projetos e experiências que formam o repertório da Plural</h2>
-      <p>Uma trajetória de elaboração, coordenação, planejamento e inovação aplicada a organizações, territórios e políticas públicas.</p>
+      <div class="eyebrow">Seleção recente</div>
+      <h2>Projetos e atuações desde 2019</h2>
+      <p>Trabalhos recentes em educação, inovação, inclusão produtiva, cultura, captação e desenvolvimento institucional.</p>
     </div>
     <div class="timeline">
-      <article class="case"><div class="year">2010</div><h3>ADRENNERJ</h3><p>Gerenciamento de projetos, planos de trabalho, convênios, captação e estruturação de núcleo de convênios e contratos.</p><span class="role">Atuação direta de Marco Antonio</span></article>
-      <article class="case"><div class="year">2010–2012</div><h3>Porto do Açu / São João da Barra</h3><p>Agenda de desenvolvimento territorial, integração de atores, conhecimento, projetos e governança territorial.</p><span class="role">Coordenação e desenvolvimento territorial</span></article>
-      <article class="case"><div class="year">2013–2014</div><h3>Macaé — Planejamento e Gestão em Saúde</h3><p>Rede oncológica, planos de trabalho, POAs, termos de referência, educação permanente e captação de recursos.</p><span class="role">Assessoria de planejamento e gestão</span></article>
-      <article class="case"><div class="year">2018–2019</div><h3>VIVA Pro — Viva Rio</h3><p>Criação e coordenação pedagógica de iniciativa de mobilização comunitária, formação, metodologia e indicadores.</p><span class="role">Criação e coordenação pedagógica</span></article>
-      <article class="case"><div class="year">2026</div><h3>O Apito e o Sagrado</h3><p>Projeto cultural de memória, ancestralidade e território, com pesquisa, fundamentação e construção técnico-artística.</p><span class="role">Projeto autoral / agente cultural</span></article>
-      <article class="case"><div class="year">2026</div><h3>Autolabor</h3><p>Estruturação de estratégia de captação, qualificação de parceiros e investidores e organização da abordagem comercial.</p><span class="role">Plural Inteligência</span></article>
+      <article class="case"><div class="year">2021–2022</div><h3>Coworking Preto</h3><p>Desenvolvimento, gestão, articulação e execução de ações de formação, economia criativa, empreendedorismo, inclusão produtiva e fortalecimento comunitário.</p><span class="role">plural · desenvolvimento e gestão</span></article>
+      <article class="case"><div class="year">2022–2024</div><h3>CECIERJ / UAB / UERJ</h3><p>Coordenação pedagógica, análise de projetos, formação continuada, metodologias híbridas e tecnologias educacionais.</p><span class="role">Repertório da plural · coordenação pedagógica</span></article>
+      <article class="case"><div class="year">2023</div><h3>Rio Innovation Week</h3><p>Co-curadoria, articulação com universidades públicas, avaliação técnica de projetos e startups e desenvolvimento de conteúdos sobre inovação e diversidade.</p><span class="role">plural · co-curadoria e avaliação técnica</span></article>
+      <article class="case"><div class="year">2026</div><h3>Autolabor</h3><p>Estratégia de captação, qualificação de parceiros e investidores e organização da abordagem comercial.</p><span class="role">plural · estratégia e captação</span></article>
+      <article class="case"><div class="year">2026 · Em estruturação</div><h3>O Apito e o Sagrado</h3><p>Participação na coordenação geral, pesquisa de história oral e articulação institucional de um projeto de memória e patrimônio imaterial no Complexo do Alemão.</p><span class="role">Instituto Move o Mundo · participação técnica de Marco Antonio</span></article>
     </div>
   </div>
 </section>
 
 <section class="section" id="sobre">
   <div class="container about-grid">
-    <div class="about-panel">
-      <img src="logo_plural.png" alt="Plural Inteligência">
-      <div><div class="since">2019</div><p>Plural Inteligência — experiência acumulada transformada em método, projeto e entrega.</p></div>
-    </div>
+    <figure class="about-panel">
+      <img src="marco-antonio-plural.webp" width="1400" height="1120" loading="lazy" alt="Ilustração de Marco Antonio trabalhando em planejamento de projetos na Plural Inteligência">
+      <figcaption class="about-caption">
+        <span class="since">plural · desde 2019</span>
+        <strong>Marco Antonio Marinho dos Santos</strong>
+        <p>Projetos, educação, inovação e articulação para gerar impacto.</p>
+      </figcaption>
+    </figure>
     <div class="about-copy">
-      <div class="eyebrow">Sobre a Plural</div>
-      <h2>Experiência de campo, pensamento de projeto e inteligência aplicada.</h2>
-      <p>A Plural Inteligência reúne a trajetória profissional de Marco Antonio Marinho dos Santos em educação, gestão pública, projetos, desenvolvimento territorial, cultura, inovação e impacto social.</p>
-      <p>O trabalho parte de um princípio simples: compreender o contexto antes de propor a solução. Por isso, combinamos escuta, pesquisa, método, planejamento, tecnologia e capacidade de execução.</p>
+      <div class="eyebrow">Uma identidade integrada</div>
+      <h2>Marco Antonio é a trajetória. A Plural é a forma de colocá-la em ação.</h2>
+      <p class="founder-role">Pedagogo e gestor de projetos com atuação comprovada em desenvolvimento territorial, inovação social, formação e articulação institucional.</p>
+      <p>A plural não separa a experiência de Marco da atuação da Plural Inteligência. A marca organiza essa trajetória em método, serviços e entregas: da escuta do território à estruturação técnica, da formação à articulação de redes.</p>
+      <p>O repertório reúne implantação de programas em territórios vulnerabilizados, coordenação de ações formativas e comunitárias, inclusão produtiva, curadoria de inovação, memória, patrimônio imaterial e articulação entre poder público, terceiro setor e comunidades.</p>
       <div class="about-list">
-        <div class="about-pill">Gestão e elaboração de projetos</div><div class="about-pill">Educação e tecnologia educacional</div>
-        <div class="about-pill">Captação e parcerias</div><div class="about-pill">Diversidade, cultura e territórios</div>
-        <div class="about-pill">Inteligência Artificial aplicada</div><div class="about-pill">Gestão pública e terceiro setor</div>
+        <div class="about-pill">Gestão e implantação de projetos</div><div class="about-pill">Formação e desenho pedagógico</div>
+        <div class="about-pill">Articulação intersetorial e comunitária</div><div class="about-pill">Desenvolvimento territorial</div>
+        <div class="about-pill">Curadoria e avaliação técnica</div><div class="about-pill">Memória e patrimônio imaterial</div>
+        <div class="about-pill">Inovação social e inclusão produtiva</div><div class="about-pill">Diversidade e fortalecimento de redes</div>
       </div>
     </div>
   </div>
 </section>
 
+<section class="section light" id="livro">
+  <div class="container book-grid">
+    <figure class="book-cover">
+      <img src="pedagogia-das-ruas-capa.webp" width="1055" height="1491" loading="lazy" alt="Capa do livro Pedagogia das Ruas, de Marco Antonio Marinho dos Santos">
+    </figure>
+    <div class="book-copy">
+      <div class="eyebrow">Livro em preparação editorial</div>
+      <h2>Pedagogia das Ruas</h2>
+      <p class="book-lead"><strong>O que a vida ensina e a escola ainda não aprendeu a enxergar.</strong> No livro, Marco Antonio transforma vivências, trabalho, território e educação em uma reflexão sobre tudo o que também nos forma fora da sala de aula.</p>
+      <span class="chapter-label">Capítulo 1 · A Rua Também Ensina</span>
+      <div class="book-quotes">
+        <blockquote class="book-quote">“As linhas ficam bonitas no currículo. A vida prefere rabiscos.”</blockquote>
+        <blockquote class="book-quote">“O currículo registra onde chegamos. A rua sabe por onde passamos.”</blockquote>
+        <blockquote class="book-quote">“Antes de qualquer projeto de futuro, existe uma história já em andamento.”</blockquote>
+      </div>
+      <p class="book-note">Trechos do capítulo 1 do manuscrito de <em>Pedagogia das Ruas</em>.</p>
+    </div>
+  </div>
+</section>
 
-<section class="section light" id="artigos">
+
+<section class="section" id="artigos">
   <div class="container">
     <div class="series-head">
       <div class="series-subtitle">
         <div class="eyebrow">Leitura e Vídeo Plural</div>
         <h2>Conteúdos em destaque</h2>
-        <p>Produção autoral da Plural Inteligência sobre projetos, políticas públicas, inovação, educação, estratégia e inteligência aplicada.</p>
+        <p>Produção autoral da plural sobre projetos, políticas públicas, inovação, educação, estratégia e inteligência aplicada.</p>
       </div>
       <div class="series-badge">Série autoral · Projetos que o tempo não venceu</div>
     </div>
@@ -434,7 +496,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 
       <article class="content-card video-card">
         <div class="video-frame">
-          <video controls playsinline preload="metadata" poster="poster_01.jpg">
+          <video controls playsinline preload="metadata" poster="poster_01.jpg" aria-label="Vídeo Cultura e Fé">
             <source src="video_plural_01.mp4" type="video/mp4">
           </video>
         </div>
@@ -447,7 +509,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 
       <article class="content-card video-card">
         <div class="video-frame">
-          <video controls playsinline preload="metadata" poster="poster_02.jpg">
+          <video controls playsinline preload="metadata" poster="poster_02.jpg" aria-label="Vídeo Rouanet nas Favelas">
             <source src="video_plural_02.mp4" type="video/mp4">
           </video>
         </div>
@@ -467,25 +529,30 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
 <section class="section" id="contato">
   <div class="container">
     <div class="cta-box">
-      <h2>Tem um projeto, uma ideia ou um desafio que precisa sair do papel?</h2>
-      <p>Conte o que você precisa transformar. A Plural ajuda a organizar o problema, estruturar o projeto e encontrar o caminho para viabilizá-lo.</p>
-      <a class="btn"  href="https://wa.me/message/RKMMH5FBGR34D1" target="_blank" rel="noopener noreferrer">FALAR COM A PLURAL NO WHATSAPP</a>
+      <h2>Qual desafio você precisa organizar agora?</h2>
+      <p>Escolha o assunto. O WhatsApp será aberto com sua necessidade identificada para tornar a conversa mais objetiva.</p>
+      <div class="cta-actions">
+        <a class="btn" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20projetos%20e%20capta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">PROJETOS E CAPTAÇÃO</a>
+        <a class="btn" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20educa%C3%A7%C3%A3o%20e%20inova%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">EDUCAÇÃO E INOVAÇÃO</a>
+        <a class="btn" href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20IA%2C%20processos%20e%20estrat%C3%A9gia." target="_blank" rel="noopener noreferrer">IA E PROCESSOS</a>
+      </div>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="logo_plural.png" class="footer-logo" alt="Plural Inteligência">
-        <p>Educação • Inovação • IA • Projetos • Impacto</p>
+        <p class="brand-name" style="color:#fff;margin:0 0 10px">plural</p>
+        <p>Marco Antonio Marinho dos Santos + Plural Inteligência<br>Educação • Inovação • IA • Projetos • Impacto</p>
       </div>
       <div>
         <h3>CONTATO</h3>
         <p><a href="mailto:plural.mams@gmail.com">plural.mams@gmail.com</a><br>
         <a href="tel:+5521966586042">21 96658-6042</a><br>
-        <a  href="https://wa.me/message/RKMMH5FBGR34D1" target="_blank" rel="noopener noreferrer">WhatsApp Business: 21 96658-6042</a></p>
+        <a href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia." target="_blank" rel="noopener noreferrer">WhatsApp: 21 96663-7475</a></p>
       </div>
       <div>
         <h3>REDES, SITE E ENDEREÇO</h3>
@@ -495,7 +562,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
       </div>
     </div>
     <div class="legal">
-      <p>© 2026 Plural Inteligência. Todos os direitos reservados.</p>
+      <p>© 2026 plural. Todos os direitos reservados.</p>
       <p>Portfólio selecionado. Instituições citadas preservam a titularidade de suas respectivas iniciativas.</p>
     </div>
   </div>
