@@ -183,6 +183,10 @@ footer{background:#041F45;color:#fff;padding:45px 0 28px}
 .footer-logo{width:230px;max-width:100%;margin-bottom:12px;filter:brightness(0) invert(1)}
 footer p, footer a{color:rgba(255,255,255,.78);font-size:14px}
 footer h3{color:#fff;font-size:15px;margin-bottom:12px}
+.footer-list{list-style:none;display:grid;gap:3px}
+.footer-list a{display:inline-flex;align-items:center;min-height:32px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .2s ease,color .2s ease}
+.footer-list a:hover,.footer-list a:focus-visible{color:#fff;text-decoration-color:currentColor}
+.footer-subheading{margin-top:22px}
 .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mobile-menu{display:none}
 @media(max-width:900px){
@@ -197,6 +201,7 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
   .method:before{display:none}
   .timeline{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr}
+  .footer-list a{min-height:44px}
   .about-list{grid-template-columns:1fr}
   .cta-actions{display:grid}
   .cta-actions .btn{width:100%}
@@ -548,15 +553,21 @@ footer h3{color:#fff;font-size:15px;margin-bottom:12px}
       </div>
       <div>
         <h3>CONTATO</h3>
-        <p><a href="mailto:plural.mams@gmail.com">plural.mams@gmail.com</a><br>
-        <a href="tel:+5521966586042">21 96658-6042</a><br>
-        <a href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia." target="_blank" rel="noopener noreferrer">WhatsApp: 21 96663-7475</a></p>
+        <ul class="footer-list">
+          <li><a href="mailto:plural.mams@gmail.com?subject=Contato%20pelo%20site%20da%20plural" aria-label="Enviar e-mail para a plural">E-mail: plural.mams@gmail.com</a></li>
+          <li><a href="tel:+5521966586042" aria-label="Ligar para a plural no telefone 21 96658-6042">Telefone: 21 96658-6042</a></li>
+          <li><a href="https://wa.me/5521966637475?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Plural%20Intelig%C3%AAncia." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a plural pelo WhatsApp; abre em nova guia">WhatsApp: 21 96663-7475</a></li>
+        </ul>
       </div>
       <div>
-        <h3>REDES, SITE E ENDEREÇO</h3>
-        <p><a href="https://www.linkedin.com/in/mmarinhosantos/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://www.instagram.com/plural.inteligencia/" target="_blank" rel="noopener noreferrer">Instagram</a><br>
-        <a href="https://mmarinhosantos.github.io/">mmarinhosantos.github.io</a><br>
-        Estr. Adhemar Bebiano, 3546/23<br>Inhaúma · Rio de Janeiro · RJ<br>CEP 20766-720</p>
+        <h3>REDES E SITE</h3>
+        <ul class="footer-list">
+          <li><a href="https://www.instagram.com/plural.inteligencia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da plural; abre em nova guia">Instagram da plural</a></li>
+          <li><a href="https://www.linkedin.com/in/mmarinhosantos/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Marco Antonio; abre em nova guia">LinkedIn de Marco Antonio</a></li>
+          <li><a href="https://mmarinhosantos.github.io/" aria-label="Página inicial do site da plural">Site oficial</a></li>
+        </ul>
+        <h3 class="footer-subheading">LOCALIZAÇÃO</h3>
+        <p>Estr. Adhemar Bebiano, 3546/23<br>Inhaúma · Rio de Janeiro · RJ<br>CEP 20766-720</p>
       </div>
     </div>
     <div class="legal">
